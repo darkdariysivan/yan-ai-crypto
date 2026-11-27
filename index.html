@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YAN AI CRYPTO</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:22px 16px 35px;
+ font-family:Arial,sans-serif;color:#eef5ff;
+ background:
+ radial-gradient(ellipse at 10% 0%,#173b65 0%,transparent 42%),
+ radial-gradient(ellipse at 100% 35%,#32164f 0%,transparent 40%),
+ linear-gradient(155deg,#070d1b,#10172c 55%,#080d19);
+ min-height:100vh
+}
+.header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:21px;font-weight:900;letter-spacing:1px}
+.logo span{color:#35e5e0}
+.status{font-size:10px;color:#42e6bd;border:1px solid #236d60;padding:7px 10px;border-radius:20px}
+.sub{color:#8496b5;font-size:12px;margin-top:7px}
+.hero{
+ margin-top:25px;padding:22px;border-radius:22px;
+ background:linear-gradient(130deg,#142e4c,#24204a);
+ border:1px solid #35517b;
+ box-shadow:0 12px 35px #0005
+}
+.eyebrow{font-size:11px;color:#8ca9ca;letter-spacing:2px}
+.hero h1{font-size:27px;margin:12px 0 7px}
+.hero p{font-size:13px;color:#a9bad3;line-height:1.5}
+.pill{display:inline-block;margin-top:9px;padding:7px 12px;border-radius:20px;background:#123c43;color:#5af0d4;font-size:11px}
+.section{margin:27px 0 13px;display:flex;justify-content:space-between;align-items:center}
+.section h2{font-size:16px;margin:0}
+.muted{font-size:11px;color:#8294b1}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.card{
+ padding:16px;border-radius:17px;
+ background:linear-gradient(145deg,#17243b,#111a2d);
+ border:1px solid #263955
+}
+.card small{color:#8da1bd;font-size:11px}
+.value{font-size:23px;font-weight:800;margin-top:10px}
+.note{font-size:10px;color:#8397b4;margin-top:5px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{
+ border:0;border-radius:15px;padding:18px 10px;
+ color:white;font-size:12px;font-weight:800;
+ background:linear-gradient(120deg,#087f9b,#2856b5);
+ box-shadow:0 6px 20px #087f9b35
+}
+button.secondary{background:linear-gradient(120deg,#482c83,#762e91)}
+button.dark{background:#1b2941;border:1px solid #354968;box-shadow:none}
+button:active{transform:scale(.97)}
+.coins{display:flex;flex-direction:column;gap:9px}
+.coin{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:14px;border-radius:14px;background:#131f33;border:1px solid #253752
+}
+.coin b{font-size:13px}
+.coin small{display:block;color:#8194b0;font-size:10px;margin-top:4px}
+.wait{color:#f4c76a;font-size:11px}
+.footer{text-align:center;color:#62748e;font-size:10px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="header">
+ <div class="logo">YAN <span>AI</span> CRYPTO</div>
+ <div class="status">● SPOT / TEST</div>
+</div>
+<div class="sub">Інтелектуальна система аналізу ринку</div>
+
+<div class="hero">
+ <div class="eyebrow">YAN AI TRADING SYSTEM</div>
+ <h1>Керуй ринком.<br>Не емоціями.</h1>
+ <p>Аналіз криптовалют, торгові сигнали та контроль тестових позицій в одному місці.</p>
+ <div class="pill">✦ Система активна · V6.4</div>
+</div>
+
+<div class="section">
+ <h2>Огляд системи</h2>
+ <span class="muted">Демонстраційний вигляд</span>
+</div>
+<div class="grid">
+ <div class="card"><small>РЕЖИМ</small><div class="value">SPOT</div><div class="note">Без ф'ючерсів</div></div>
+ <div class="card"><small>МІН. SCORE</small><div class="value">70</div><div class="note">Поріг сигналу</div></div>
+ <div class="card"><small>МОНЕТ У СКАНЕРІ</small><div class="value">10</div><div class="note">Моніторинг ринку</div></div>
+ <div class="card"><small>МАКС. СТАВКА</small><div class="value">$10</div><div class="note">Тільки тестовий режим</div></div>
+</div>
+
+<div class="section"><h2>Панель керування</h2><span class="muted">Обери дію</span></div>
+<div class="actions">
+ <button onclick="send('SCAN')">⌕ СКАНУВАТИ РИНОК</button>
+ <button class="secondary" onclick="send('TEST')">⚡ АВТОТОРГІВЛЯ</button>
+ <button class="dark" onclick="send('STATUS')">▣ СТАТУС УГОД</button>
+ <button class="dark" onclick="send('STATS')">▤ СТАТИСТИКА</button>
+</div>
+
+<div class="section"><h2>Моніторинг монет</h2><span class="muted">10 активів</span></div>
+<div class="coins">
+ <div class="coin"><div><b>₿ Bitcoin</b><small>BTC / USDT</small></div><span class="wait">ОЧІКУВАННЯ</span></div>
+ <div class="coin"><div><b>Ξ Ethereum</b><small>ETH / USDT</small></div><span class="wait">ОЧІКУВАННЯ</span></div>
+ <div class="coin"><div><b>◎ Solana</b><small>SOL / USDT</small></div><span class="wait">ОЧІКУВАННЯ</span></div>
+</div>
+<div class="footer">YAN AI CRYPTO · V6.4 · SPOT TEST SYSTEM</div>
+
+<script>
+const tg=window.Telegram.WebApp;
+tg.ready();
+tg.expand();
+function send(action){
+ if(tg && tg.sendData){
+  tg.sendData(action);
+ }else{
+  alert("Інтерфейс готовий. Підключення Telegram буде налаштовано окремо.");
+ }
+}
+</script>
+</body>
+</html>
